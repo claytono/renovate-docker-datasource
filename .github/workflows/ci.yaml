@@ -21,12 +21,7 @@ jobs:
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
 
       - name: Cache pre-commit
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
-        with:
-          path: ~/.cache/pre-commit
-          key: precommit-${{ hashFiles('.pre-commit-config.yaml') }}
-          restore-keys: |
-            precommit-
+        uses: claytono/github-actions/pre-commit-cache@bb6a097bda5506200cd965f95439fed30354c169 # main
 
       - name: Lint
         run: nix develop --command pre-commit run --all-files --show-diff-on-failure
