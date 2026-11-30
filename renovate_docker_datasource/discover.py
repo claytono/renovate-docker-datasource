@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 # One line, so that the custom manager in renovate.json can update it.
-RENOVATE_IMAGE = "ghcr.io/renovatebot/renovate:44.234.1@sha256:7f97a190186bbb994ace854b17afe29e3c37c1f672a2b2d28ebd433c17a612df"  # noqa: E501
+RENOVATE_IMAGE = "ghcr.io/renovatebot/renovate:44.240.0@sha256:e33a3330128949311ebc9c4c2ffda7452ab58da8a04e17216a03755ca3449949"  # noqa: E501
 
 OFFERABLE_SCRIPT = Path(__file__).with_name("offerable.mjs")
 
