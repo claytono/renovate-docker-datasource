@@ -1,126 +1,6 @@
 {
   "releases": [
     {
-      "version": "44.234.1",
-      "releaseTimestamp": "2026-11-12T17:13:22Z",
-      "digest": "sha256:7f97a190186bbb994ace854b17afe29e3c37c1f672a2b2d28ebd433c17a612df"
-    },
-    {
-      "version": "44.236.3",
-      "releaseTimestamp": "2026-11-13T03:45:15Z",
-      "digest": "sha256:22aca961ed3358b4b40819e6797713c96c4fe0f945e250fdf2a38bb1c69dcab1"
-    },
-    {
-      "version": "44.236.4",
-      "releaseTimestamp": "2026-11-13T03:45:15Z",
-      "digest": "sha256:c00542ee2c0ca5623fd9e98b3878ae175ddc7b6a695c7bd04aceba8a9b44d0e4"
-    },
-    {
-      "version": "44.236.5",
-      "releaseTimestamp": "2026-11-13T03:45:15Z",
-      "digest": "sha256:935fc7f1de18fdde6cc40c9dd57cc06a4300251b4997e3841ffd9b1e84972767"
-    },
-    {
-      "version": "44.237.0",
-      "releaseTimestamp": "2026-11-13T03:45:15Z",
-      "digest": "sha256:ed34b8e932ebdd735a6acf498afc599918a93c7125e2fea7f06ed71440067853"
-    },
-    {
-      "version": "44.237.1",
-      "releaseTimestamp": "2026-11-13T04:21:50Z",
-      "digest": "sha256:f80455e144c085aa4b71ed4c0f89477675217de742464e09a09868c4917e8d10"
-    },
-    {
-      "version": "44.235.0",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:c36391712d77f9912943d8922d04d4fd1ee393dbde330b9565cb0e763ac7764c"
-    },
-    {
-      "version": "44.235.1",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:b84e0630ca478e0318b85512e510b61f55a00b30b5b039585be2cb8460cce188"
-    },
-    {
-      "version": "44.235.2",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:37e53649fc2c90effed0f256d978964ae7e85243e0c903ebaf89a14446088462"
-    },
-    {
-      "version": "44.235.3",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:5ab865a8d9a730b07d41fb434110c3e97243dc8c21efb029c60f748d0523d292"
-    },
-    {
-      "version": "44.235.4",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:6ef4ae76af70f842dcf0adb8240b5149872fa5a433eaa348a60a7b212b6235ef"
-    },
-    {
-      "version": "44.235.5",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:58c1269502d4fc2b6a5fa9fb095cf6d967352d666e2650553fbf877b22604891"
-    },
-    {
-      "version": "44.236.0",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:d003ec27afa0c20db3c425c8c059eadf8619f683d6213edaf2c2d95164a10f1c"
-    },
-    {
-      "version": "44.236.1",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:4047884688ebbc59ecc1c8a22d1ca147865872eca8b1bd5a70553769f2aa0fb8"
-    },
-    {
-      "version": "44.236.2",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:55deecada47b7a8b1bf07218c91fd62f380d374a2b87e08570af5bfcd63c34d8"
-    },
-    {
-      "version": "44.237.2",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:6da02401977f6c9658a268e296b98e0f6fac5f9ac2ef8cd80a05feafe24ca566"
-    },
-    {
-      "version": "44.237.3",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:2f8e7e452e276cf21fa644a6aee470f720f3351b26e423625113fed06d3a65ef"
-    },
-    {
-      "version": "44.238.0",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:9f3b520cdf749cf43164e7d809b37001b2f75f4a08b2a78d25a98bfb0abdd7bf"
-    },
-    {
-      "version": "44.238.1",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:61ed3234bfdb63c0251bb3cd5f33168dbc6813268b75be41c680b96486381b09"
-    },
-    {
-      "version": "44.238.2",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:971407b3ccddd2894d1df46060fc44ebc80447e4fdd6095f81d1143ab3f0cfdf"
-    },
-    {
-      "version": "44.238.3",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:fb2cb3fa86241eba7098491aa1b070313fc51f5c0688122b19787bceaee4beba"
-    },
-    {
-      "version": "44.239.0",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:56c9cd93b1baf92ebcc121cdd5cffa46daeeb09e23460cf1c363627a6e5334a6"
-    },
-    {
-      "version": "44.239.1",
-      "releaseTimestamp": "2026-11-13T20:08:18Z",
-      "digest": "sha256:7dba1a3b916a2cf302ba0df458ddcc8fcbac3c92d0fe9882ac13ba0363de656b"
-    },
-    {
-      "version": "44.239.2",
-      "releaseTimestamp": "2026-11-16T04:24:58Z",
-      "digest": "sha256:f09d7b204992d3973ff8e5923c3ceca8bd9ecb07a5014a7dccef5aa087e6f789"
-    },
-    {
       "version": "44.240.0",
       "releaseTimestamp": "2026-11-16T04:24:58Z",
       "digest": "sha256:e33a3330128949311ebc9c4c2ffda7452ab58da8a04e17216a03755ca3449949"
@@ -604,6 +484,41 @@
       "version": "45.4.0",
       "releaseTimestamp": "2026-11-29T04:22:31Z",
       "digest": "sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89"
+    },
+    {
+      "version": "45.5.0",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:a02545f35c7762624cab9357ae9f4bea296bd1e5eb8b0ba55e2feb649bad6677"
+    },
+    {
+      "version": "45.5.1",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:9af337e9d7e1ff160a3b53f1703b6f16e9e04781f746491760d125b67b9a05d4"
+    },
+    {
+      "version": "45.6.0",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:7ade80da764bf37c73da80bed54df334f90b071356e66a374dcf482a1d8dbfdc"
+    },
+    {
+      "version": "45.6.1",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:af4fc959e6e8643c7b19b210d09f0d3d682b0f2a1f60e1a34c86a6d826024268"
+    },
+    {
+      "version": "45.6.2",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:a54deea89f5a706ec635d47ee52903497bf1ad06161d1549977f6a9d5d653b5a"
+    },
+    {
+      "version": "45.6.3",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:5fc81aa3ac018cff72be46a3f98f627bc21ab5b7c6aed7b3fe120597d3925aff"
+    },
+    {
+      "version": "45.6.4",
+      "releaseTimestamp": "2026-12-01T04:31:25Z",
+      "digest": "sha256:552077ba188ea9baaf4dd6f962cb04cd334f12e55dad653369f402a400040985"
     }
   ]
 }

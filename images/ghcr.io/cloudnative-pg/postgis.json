@@ -28,7 +28,7 @@
     {
       "version": "17.12-3.7.0-standard-trixie",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:b053a93d0687b4ee85418447ffb0a9436461c72efef2e316012728b34f2e50cf"
+      "digest": "sha256:879a68b15ef63284f8b59216a6c5cc375df03271a7a3d514f2f2a7629753c6cd"
     },
     {
       "version": "17.9-3.6.2-standard-trixie",
@@ -83,12 +83,12 @@
     {
       "version": "18.7-3.7.0-standard-trixie",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:f0701e84239fc3732880529125a3a1c97cae7e57d24e77c3df9689c4c03811b3"
+      "digest": "sha256:f11dc4bcb79796fa411c928736077663fd789a1b076415129f034c3aedbb8068"
     },
     {
       "version": "19.0-3.7.0-standard-trixie",
       "releaseTimestamp": "2026-11-21T04:21:02Z",
-      "digest": "sha256:aee4aabf2763a2fbf3d36a0ea9a88e18b063078f7d122e5e57b28dd9aa68dcca"
+      "digest": "sha256:9a8e220d0173fd5c435cde02c9bc6257daee3da0bd5bdce6663c74554fff2d43"
     }
   ]
 }
