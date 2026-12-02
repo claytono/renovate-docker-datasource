@@ -64,6 +64,11 @@
       "version": "2026.12.0b3",
       "releaseTimestamp": "2026-11-30T12:32:27Z",
       "digest": "sha256:7d5731d198b726f8b3b96f02d0d46a0c70aa94b79ad57857b9c5a8a0058d2c63"
+    },
+    {
+      "version": "2026.12.0b5",
+      "releaseTimestamp": "2026-12-02T00:52:18Z",
+      "digest": "sha256:41a3901767f2bbd8f05b6c4501cc29ad8a3ab643b4ecfa50a424baa50a49bd2b"
     }
   ]
 }
