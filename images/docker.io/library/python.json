@@ -8,12 +8,12 @@
     {
       "version": "3.14",
       "releaseTimestamp": "2026-11-11T23:07:52Z",
-      "digest": "sha256:3d1b3b9decb8ee0a344593fa3418654d731ac2ca4b0e43f04f5842fe2471521e"
+      "digest": "sha256:98a634346dfdef97987d97a797084d88becf98d688e183c06e4e9b7289e080b8"
     },
     {
       "version": "3.15",
       "releaseTimestamp": "2026-11-11T23:08:30Z",
-      "digest": "sha256:e4bc83a3314d078d651f06c8440e9a03ba892ee2f6577437f174abd8731fb343"
+      "digest": "sha256:9a432b7f5e2d651c668113227e93fac71728470ccc792061e903c2f074741028"
     }
   ]
 }
