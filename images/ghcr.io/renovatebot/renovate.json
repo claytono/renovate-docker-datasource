@@ -519,6 +519,56 @@
       "version": "45.6.4",
       "releaseTimestamp": "2026-12-01T04:31:25Z",
       "digest": "sha256:552077ba188ea9baaf4dd6f962cb04cd334f12e55dad653369f402a400040985"
+    },
+    {
+      "version": "45.10.0",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:5e5b9c453490a750f3f3382489783b54a6be3bca6dc8f58d2c87dec9d57bfc78"
+    },
+    {
+      "version": "45.11.0",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:fb457d00237912296cbf5398e11720cfae9191475cb4c4c44c3e321c1c7ac888"
+    },
+    {
+      "version": "45.11.1",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:fe7aae0f0d9c4205b0bbfebb1223283560758b48b54e413f42b34cc74e65a3e0"
+    },
+    {
+      "version": "45.11.2",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:29a7d71b6a5c5263919aa6e8bee740bbdfde7bb58d1dd16f9d1098edbc12628e"
+    },
+    {
+      "version": "45.6.5",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:961cf7707de6b1babbc3af40e0af3f807d4f46088a649e20e1147aa8b55a338c"
+    },
+    {
+      "version": "45.6.6",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:6892ec4dda6c07804798c43079b5c940aabb800285407253df30d15ba8cc5640"
+    },
+    {
+      "version": "45.7.0",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:52d0aaf7baca78a29b5c904efd7f555c64493f1f35898859ea6880f09c8c3abc"
+    },
+    {
+      "version": "45.8.0",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:cf88f568070fb220dfda1d7d8bda17a4a75f3b1a17e99e332e89e68b31138475"
+    },
+    {
+      "version": "45.9.0",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:d540dbce2d40d3e417607782a50d19b4adc29e99567d8a2e75f177b67dc696f7"
+    },
+    {
+      "version": "45.9.1",
+      "releaseTimestamp": "2026-12-02T04:29:26Z",
+      "digest": "sha256:059ac44a64afaa8a31e686f444842453412c7176b06367eff0989adfcc1f4496"
     }
   ]
 }

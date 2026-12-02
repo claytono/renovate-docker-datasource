@@ -1,19 +1,14 @@
 {
   "releases": [
     {
-      "version": "python3.14-trixie-slim",
-      "releaseTimestamp": "2026-11-11T23:37:34Z",
-      "digest": "sha256:b093dbbd7963c765325ecdf866d42915f5327e135569f9dae9c77cac63559bf2"
-    },
-    {
       "version": "python3.15-trixie",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:63b8aec201ff598723dbac91c5c38d70bdacde3d067d3ceba68761077747a945"
+      "digest": "sha256:1513f0d744203e86ec8809a9161425ebacb69edbf82c7d23192a0e432ca0883c"
     },
     {
       "version": "python3.15-trixie-slim",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:3ee10471b12b57f6f86d03f68c44fbd4bb8d5540efa25ab3b89159e1216b1a70"
+      "digest": "sha256:4293845b089f4edea0dec16e1293ca170c53525b22c159b5d01f851109dbf8c8"
     }
   ]
 }

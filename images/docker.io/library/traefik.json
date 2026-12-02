@@ -1,26 +1,6 @@
 {
   "releases": [
     {
-      "version": "v3.7.17",
-      "releaseTimestamp": "2026-11-06T02:10:23Z",
-      "digest": "sha256:f4bb143d1135a579b630ed491e17ec50f6f7c9c6a30585ff3d385471d2a86f5a"
-    },
-    {
-      "version": "3.7.18",
-      "releaseTimestamp": "2026-11-11T02:10:22Z",
-      "digest": "sha256:9c437ac4f09ce6f4980a8544902d3475fdf70a1a7c578729581d2535dfa7d635"
-    },
-    {
-      "version": "v3.7.18",
-      "releaseTimestamp": "2026-11-11T02:12:12Z",
-      "digest": "sha256:9c437ac4f09ce6f4980a8544902d3475fdf70a1a7c578729581d2535dfa7d635"
-    },
-    {
-      "version": "3.7.19",
-      "releaseTimestamp": "2026-11-13T20:10:25Z",
-      "digest": "sha256:a6c0194dda77bcb804824580f36fa7edc56e315b1acfe933366c8b52844a78a4"
-    },
-    {
       "version": "v3.7.19",
       "releaseTimestamp": "2026-11-13T20:11:58Z",
       "digest": "sha256:a6c0194dda77bcb804824580f36fa7edc56e315b1acfe933366c8b52844a78a4"

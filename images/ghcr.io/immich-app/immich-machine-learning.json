@@ -1,51 +1,6 @@
 {
   "releases": [
     {
-      "version": "v3.2.2-cuda",
-      "releaseTimestamp": "2026-11-11T23:37:34Z",
-      "digest": "sha256:38001e84ce46206e9e019d8ee7f567bf55914f019dff8f6a70d02fd93bb14073"
-    },
-    {
-      "version": "v3.2.4-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:b9fdebfe7f07ff71f77e9d67d509d83c5e055da486a07c12080669c82a80c65e"
-    },
-    {
-      "version": "v3.3.0-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:72c6276bd96505b8cf543bbb3dc58da9fd0654fe361ba4140dca8407e3a2be71"
-    },
-    {
-      "version": "v3.3.1-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:d1a195d377cfac65886901a6b2d4040b61b7e7db7ca55db1598622d3a2f125e2"
-    },
-    {
-      "version": "v3.3.3-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:1bbdd544178fbd5702fba7f2932505a78ec98d6a0f90e0ae87caaa2696228f5c"
-    },
-    {
-      "version": "v3.3.4-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:d07d00a30cf1eaccc8ebfe681ce54b9016a21fb974c15af4782523a7ecb8018a"
-    },
-    {
-      "version": "v3.3.5-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:ba820b5b2ce199ef085bd5a42f092218f16994149019c5ab252bf387c22a99b4"
-    },
-    {
-      "version": "v3.3.6-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:2c2721c54c5e245b095eea3eb0cda743d112a3f537555b39e2e9a112879a50c1"
-    },
-    {
-      "version": "v3.4.0-cuda",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:f00e50f07095073db6de22f4032c8552dd42f84838549ae9f6add6f083012d35"
-    },
-    {
       "version": "v3.4.1-cuda",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
       "digest": "sha256:aaa7eb0f47e3815a1c575790085474e01c129df7c47ffbbcbfd80947d4c41339"

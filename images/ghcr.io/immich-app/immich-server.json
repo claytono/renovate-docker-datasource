@@ -1,51 +1,6 @@
 {
   "releases": [
     {
-      "version": "v3.2.2",
-      "releaseTimestamp": "2026-11-11T23:37:34Z",
-      "digest": "sha256:79cc1623323d5894922686d8743b4780181428f98eecbfb58ce12c41ef02d1ea"
-    },
-    {
-      "version": "v3.2.4",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:d317916b28090c33eb36b308464ea391f8b7df1d850fcfea227a39ec879718c2"
-    },
-    {
-      "version": "v3.3.0",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:be56bc12c17a84617a979ad1eab1d9105bbec1955ffa7da09b3f9cf79d3bd09d"
-    },
-    {
-      "version": "v3.3.1",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:db996e352359771c6a3db121a0ed8761516b22f727fc092a0f46dcfef82c1bc1"
-    },
-    {
-      "version": "v3.3.3",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:bae7664ff3aa4c2c1fcbdcdd86b40b105643c5f861f3e6a770fc760089f25862"
-    },
-    {
-      "version": "v3.3.4",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:f6475c58b07a8d89ec845aa8782731d36656c3c17d943e0a101dc6ed99a2e53f"
-    },
-    {
-      "version": "v3.3.5",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:485d546a2e31d6a8b4db8423fcba5c109de8c218d93410af115fd1ccfc4352a6"
-    },
-    {
-      "version": "v3.3.6",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:e1981983b1c13f6024b57d72e7ecae3342eed1581201ab09fb248932d86c593a"
-    },
-    {
-      "version": "v3.4.0",
-      "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:7b7b575029168bfb9eb901d868ce7dbfda0d7818e78aaace29b7b8a08cd4e7d5"
-    },
-    {
       "version": "v3.4.1",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
       "digest": "sha256:7c489add298fc2f92cda4c777de6462aa206877e04087b815f62c7664af0b53b"
