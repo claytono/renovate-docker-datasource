@@ -569,6 +569,16 @@
       "version": "45.9.1",
       "releaseTimestamp": "2026-12-02T04:29:26Z",
       "digest": "sha256:059ac44a64afaa8a31e686f444842453412c7176b06367eff0989adfcc1f4496"
+    },
+    {
+      "version": "45.12.0",
+      "releaseTimestamp": "2026-12-03T04:28:50Z",
+      "digest": "sha256:832fe16bda8aadd9189d80f9a7ee43a5fdcf091c5fc207266a975207123033d3"
+    },
+    {
+      "version": "45.12.1",
+      "releaseTimestamp": "2026-12-03T04:28:50Z",
+      "digest": "sha256:2b85a6298319d2e1261293e00cec9009cbf47915f69828219e7c87c1b861f8ce"
     }
   ]
 }
