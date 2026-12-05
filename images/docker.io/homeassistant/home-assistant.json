@@ -6,21 +6,6 @@
       "digest": "sha256:23f4dfbb69ce76315dbc4de7915504f1c2dcecd7ca2648113a493a385972e133"
     },
     {
-      "version": "2026.11.0b5",
-      "releaseTimestamp": "2026-11-04T12:36:50Z",
-      "digest": "sha256:f02510607708104cf610f801acfde3f9eab4e010db7d3b7c911c8271e35f3ee4"
-    },
-    {
-      "version": "2026.11.0b6",
-      "releaseTimestamp": "2026-11-04T16:37:27Z",
-      "digest": "sha256:dfeb3e4b50095f0cbb68e1069427249e30d16971927cb04fc59c99b67de76642"
-    },
-    {
-      "version": "2026.11.0",
-      "releaseTimestamp": "2026-11-04T17:53:33Z",
-      "digest": "sha256:c6c1ca9931036bf3a2c4cc088d8db25dfea3b33935a5ecc83c40349462e2f69e"
-    },
-    {
       "version": "2026.11.1",
       "releaseTimestamp": "2026-11-09T19:08:39Z",
       "digest": "sha256:6785d1eca68747a524c156faae1b139ed415c07357386ae6fe17291986e59e82"
