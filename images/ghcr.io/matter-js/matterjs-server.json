@@ -1,0 +1,14 @@
+{
+  "releases": [
+    {
+      "version": "1.6.0",
+      "releaseTimestamp": "2026-12-07T04:24:16Z",
+      "digest": "sha256:9eb98c839d0b4b07f9230b96ad52de570f7f2a7c286c5992b4c04b6b26c08a3f"
+    },
+    {
+      "version": "1.6.1",
+      "releaseTimestamp": "2026-12-07T04:24:16Z",
+      "digest": "sha256:5591f9f65926ca4b13b34cfd9c9888cb9d9ee9f147fe0b04c8e025cbeeee0eb7"
+    }
+  ]
+}

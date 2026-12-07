@@ -3,17 +3,17 @@
     {
       "version": "3.13",
       "releaseTimestamp": "2026-11-06T05:07:45Z",
-      "digest": "sha256:def32d6e9780cf554d693678b68fa7f93c44e667c053cc1332d6407cce4ea902"
+      "digest": "sha256:80f8a540be36b8fb1251fea043e42ce01539c45232e5d7b032d79f9b0dcb3efc"
     },
     {
       "version": "3.14",
       "releaseTimestamp": "2026-11-11T23:07:52Z",
-      "digest": "sha256:c25aa1372d901c84c14910f71760d29ba9feb091502e95ef6a83026257694c93"
+      "digest": "sha256:91fb53497fc7f9e743f2ca75c2e1f55664f67b579bb9d0989304cc0634c6cbdc"
     },
     {
       "version": "3.15",
       "releaseTimestamp": "2026-11-11T23:08:30Z",
-      "digest": "sha256:05b4c03bc012030c217aa4bcdb7bcb67f24e99701bb3ec73b365d0dd0e1f4d2d"
+      "digest": "sha256:011aa1ec1331c5ebb4a68eb52c64fe5c8d086f3cd7c2b3ea059cf73e17a7a054"
     }
   ]
 }
