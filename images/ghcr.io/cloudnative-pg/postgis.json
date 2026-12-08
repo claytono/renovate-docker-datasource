@@ -3,12 +3,12 @@
     {
       "version": "18.7-3.7.0-standard-trixie",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:f11dc4bcb79796fa411c928736077663fd789a1b076415129f034c3aedbb8068"
+      "digest": "sha256:23bb0a0610506376dc5cd62d08957b0bf2ce4860a425efc6a72a74b540737557"
     },
     {
       "version": "19.0-3.7.0-standard-trixie",
       "releaseTimestamp": "2026-11-21T04:21:02Z",
-      "digest": "sha256:9a8e220d0173fd5c435cde02c9bc6257daee3da0bd5bdce6663c74554fff2d43"
+      "digest": "sha256:e7a7dc8361222d1d402719d4cbe461a655cfc35ae13b6c90db883f5ecaf773ba"
     }
   ]
 }

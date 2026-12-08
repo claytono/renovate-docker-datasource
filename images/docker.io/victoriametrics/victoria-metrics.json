@@ -9,6 +9,11 @@
       "version": "v1.157.0",
       "releaseTimestamp": "2026-11-23T12:02:59Z",
       "digest": "sha256:322a7a92fdcc269280e9c38af94c83bc76827a31b792acbc60e44394e7f29c20"
+    },
+    {
+      "version": "v1.158.0",
+      "releaseTimestamp": "2026-12-07T10:17:20Z",
+      "digest": "sha256:ba4d76cc1259e3cd11333778b303a9ba3e0929c7d6331888596abb056b31e4af"
     }
   ]
 }
