@@ -424,6 +424,61 @@
       "version": "45.20.3",
       "releaseTimestamp": "2026-12-08T04:22:35Z",
       "digest": "sha256:731131c219dc081c62a06d9f17e30de9343c487a78dc2ac6eb577fcab527f9c5"
+    },
+    {
+      "version": "45.20.4",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:ad8bb4207f4e621e6077643fdd2c303bd3fd45b81d66653f08f28fa865ce0c17"
+    },
+    {
+      "version": "45.20.5",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:e9ce973faa800f825bdcca8ec2cf6a1bee304f81548a7e014d54bb7959dd0aee"
+    },
+    {
+      "version": "45.20.6",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:c60d43d666c2eada70337019be504512fccfb773b6029cea27b4ed7ea354e595"
+    },
+    {
+      "version": "45.20.7",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:890afa9d11dd76392a6c145c58ad953b169710b164d3d925c6b74c36ad8aaeae"
+    },
+    {
+      "version": "45.21.0",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:9a7cb631234dec5b6905ff0b0e95f1d4f519dbbf888e92a4a2900c9f8e6b19ff"
+    },
+    {
+      "version": "45.22.0",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:d78c15c5bb40777b5d9dd384e2aa41e9dc96ed75a713d06fb850df227d7bd473"
+    },
+    {
+      "version": "45.23.0",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:834338c499d2fa2d9a67e94a69c201e613a5d785a164ac58cf3277f2fdd4dd66"
+    },
+    {
+      "version": "45.23.1",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:132d0204cad7e3772a1e0a702c3b53c3416a962e46395dc4ed3e57fffdab1738"
+    },
+    {
+      "version": "45.23.2",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:160dba96ab1334b6834bdcb33bea918178b358633d8e127a1aa03c3872640a80"
+    },
+    {
+      "version": "45.24.0",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:e1a23822ba0fe891be7e5c267a6e7cc83d661e3ca5d7b98dcf852317fee5b005"
+    },
+    {
+      "version": "45.24.1",
+      "releaseTimestamp": "2026-12-09T04:26:50Z",
+      "digest": "sha256:e7c8403548eb8ca00d2612014a21ef0bf661dd1742bbc0aedf7ddc7c17a1142b"
     }
   ]
 }
