@@ -4,6 +4,11 @@
       "version": "3.1.7",
       "releaseTimestamp": "2026-11-19T04:01:38Z",
       "digest": "sha256:28e41b1c19218550f516798877d701a2a9ca0903c67c2cd156df9a960da425b9"
+    },
+    {
+      "version": "3.1.8",
+      "releaseTimestamp": "2026-12-10T02:24:26Z",
+      "digest": "sha256:9d4d7fb248dab16a69282ef5c21a8bb662d48192a7f2c76de5b4f6bb1cf6dc3b"
     }
   ]
 }

@@ -479,6 +479,56 @@
       "version": "45.24.1",
       "releaseTimestamp": "2026-12-09T04:26:50Z",
       "digest": "sha256:e7c8403548eb8ca00d2612014a21ef0bf661dd1742bbc0aedf7ddc7c17a1142b"
+    },
+    {
+      "version": "45.24.2",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:0ba18ea7fc86cbf18f5fbebc44bf879aeea675635b4e136ce352d4bf74c67080"
+    },
+    {
+      "version": "45.24.3",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:e07e69a74280069c6b0d23caaaac0821b19a146f3a95f8fa9e2187c7532309bb"
+    },
+    {
+      "version": "45.24.4",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:2e6cc711aa5c925582d39508e768cb4f1220c4c757a31c735780a97f801714d0"
+    },
+    {
+      "version": "45.24.5",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:7b3a6f51331bbb24196f26effbf7b046ae2ac8672394b16209dc6b0eca153527"
+    },
+    {
+      "version": "45.24.6",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:a81589bc9db7edbe4b0857faa9bdb0ea8382b77ff54f8fe21a833ebe7fc37d20"
+    },
+    {
+      "version": "45.24.7",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:a92525384f713ad78ba6b09243d10363aa6e496e9a0bb597512f7eaf5f75382f"
+    },
+    {
+      "version": "45.25.0",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:649f85f5fccae41ccccd27fba1338d118c645478ac70a02c9bf9326682ea8da9"
+    },
+    {
+      "version": "45.25.1",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:515f802e89d1f768f1bfdf3b08c4c64f4e4b8724109a65f9095e20acd475a58d"
+    },
+    {
+      "version": "45.25.2",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:e2aadc3ae020a057e6c8bffc3a3d464c83275fe0e6382e6ac540e6af91e42fdd"
+    },
+    {
+      "version": "45.25.3",
+      "releaseTimestamp": "2026-12-10T04:27:23Z",
+      "digest": "sha256:46f9ee693b7dddb57e3587998ad9897b0101a494787a0a5d5bfc6e305e91bd18"
     }
   ]
 }
