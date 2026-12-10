@@ -6,11 +6,6 @@
       "digest": "sha256:3fef66d575ea0ea9d50aad3e05c36619228557cfa888557eac2035215a29a321"
     },
     {
-      "version": "11.26.0",
-      "releaseTimestamp": "2026-11-09T14:00:21Z",
-      "digest": "sha256:d84a68148e9d93be78ab73f19c8d547ad92874e2f02299aacd7538fddb2b1d99"
-    },
-    {
       "version": "11.26.1",
       "releaseTimestamp": "2026-11-10T09:05:24Z",
       "digest": "sha256:fefcfac3b0cebea74e00e1c6a611dc18ddd1a8f55db51e45091b63ca5e8926a1"

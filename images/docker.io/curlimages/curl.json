@@ -4,6 +4,11 @@
       "version": "8.23.0",
       "releaseTimestamp": "2026-10-28T18:01:14Z",
       "digest": "sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93"
+    },
+    {
+      "version": "8.24.0",
+      "releaseTimestamp": "2026-12-09T10:42:15Z",
+      "digest": "sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c"
     }
   ]
 }
