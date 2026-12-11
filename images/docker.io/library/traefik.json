@@ -44,6 +44,26 @@
       "version": "v3.8.1",
       "releaseTimestamp": "2026-12-07T20:12:16Z",
       "digest": "sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a"
+    },
+    {
+      "version": "3.7.22",
+      "releaseTimestamp": "2026-12-10T23:10:26Z",
+      "digest": "sha256:35f381f250fd96d26d1147cd0a16142febfe80722d512eacaaf634ba19996918"
+    },
+    {
+      "version": "3.8.2",
+      "releaseTimestamp": "2026-12-10T23:10:43Z",
+      "digest": "sha256:72627d0bb6cf903d5bf83bc5c7ed623172b1d1abc3dd750cc00fb8f6890fe531"
+    },
+    {
+      "version": "v3.7.22",
+      "releaseTimestamp": "2026-12-10T23:12:05Z",
+      "digest": "sha256:35f381f250fd96d26d1147cd0a16142febfe80722d512eacaaf634ba19996918"
+    },
+    {
+      "version": "v3.8.2",
+      "releaseTimestamp": "2026-12-10T23:12:21Z",
+      "digest": "sha256:72627d0bb6cf903d5bf83bc5c7ed623172b1d1abc3dd750cc00fb8f6890fe531"
     }
   ]
 }
