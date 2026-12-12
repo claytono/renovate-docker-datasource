@@ -4,6 +4,36 @@
       "version": "1.3.2",
       "releaseTimestamp": "2026-11-21T04:21:02Z",
       "digest": "sha256:16be075c5517b5ceab201d0105938c1a890f5b315bf185fdfa98d47f12f6bd03"
+    },
+    {
+      "version": "1.4.0",
+      "releaseTimestamp": "2026-12-12T04:25:03Z",
+      "digest": "sha256:8dfabc059864b353b277927d2cea31f10722b465d849857468e0ffa0f7f018e2"
+    },
+    {
+      "version": "1.4.0-amd64",
+      "releaseTimestamp": "2026-12-12T04:25:03Z",
+      "digest": "sha256:e8d69b021ce3008aa22698cd6ea3bb5f4f419b60944299f2fa31f4c437c3841f"
+    },
+    {
+      "version": "1.4.0-arm64",
+      "releaseTimestamp": "2026-12-12T04:25:03Z",
+      "digest": "sha256:f321baa24943759737fab62d1a28623e45561303e5ddfff0e4b0d4ff2317ea3f"
+    },
+    {
+      "version": "1.4.1b1",
+      "releaseTimestamp": "2026-12-12T04:25:03Z",
+      "digest": "sha256:a9dfe5b6e77b46b970f2c3f4c529ae54f9f898d0c9f341c327a144f5e5b4ebfd"
+    },
+    {
+      "version": "1.4.1b1-amd64",
+      "releaseTimestamp": "2026-12-12T04:25:03Z",
+      "digest": "sha256:dcdd3b9a67919e6772529588fa55741a1e273669d26871051a6871f88b879cdc"
+    },
+    {
+      "version": "1.4.1b1-arm64",
+      "releaseTimestamp": "2026-12-12T04:25:03Z",
+      "digest": "sha256:ecf4ff6bc0e8df91fce5d0890e7d203a0b7c3f9efb981d35cc82012735873d8a"
     }
   ]
 }
