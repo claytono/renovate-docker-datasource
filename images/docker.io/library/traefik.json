@@ -48,22 +48,22 @@
     {
       "version": "3.7.22",
       "releaseTimestamp": "2026-12-10T23:10:26Z",
-      "digest": "sha256:35f381f250fd96d26d1147cd0a16142febfe80722d512eacaaf634ba19996918"
+      "digest": "sha256:bf60d74737622fa3afae634d6d438eb3504befd8c31ea0d89728455e66f57cc2"
     },
     {
       "version": "3.8.2",
       "releaseTimestamp": "2026-12-10T23:10:43Z",
-      "digest": "sha256:72627d0bb6cf903d5bf83bc5c7ed623172b1d1abc3dd750cc00fb8f6890fe531"
+      "digest": "sha256:2726607832a1f9475c4b011547ccc27bba3d29bca70841696e46fd3f3cdaf267"
     },
     {
       "version": "v3.7.22",
       "releaseTimestamp": "2026-12-10T23:12:05Z",
-      "digest": "sha256:35f381f250fd96d26d1147cd0a16142febfe80722d512eacaaf634ba19996918"
+      "digest": "sha256:bf60d74737622fa3afae634d6d438eb3504befd8c31ea0d89728455e66f57cc2"
     },
     {
       "version": "v3.8.2",
       "releaseTimestamp": "2026-12-10T23:12:21Z",
-      "digest": "sha256:72627d0bb6cf903d5bf83bc5c7ed623172b1d1abc3dd750cc00fb8f6890fe531"
+      "digest": "sha256:2726607832a1f9475c4b011547ccc27bba3d29bca70841696e46fd3f3cdaf267"
     }
   ]
 }
