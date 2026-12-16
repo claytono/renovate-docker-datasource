@@ -3,12 +3,12 @@
     {
       "version": "python3.15-trixie",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:24d5986017ce797920baf02bbe7b029dec34514dcdcc08e93ca8e867979ca634"
+      "digest": "sha256:56d5e04e0cedc2377224e0288408c98916aa2736cd0beb4e3d1f42440dadda8f"
     },
     {
       "version": "python3.15-trixie-slim",
       "releaseTimestamp": "2026-11-13T17:34:40Z",
-      "digest": "sha256:13f26d88c3acd9b155db42e52d4d6e5620d94f5f6617dee5461dfdf550fb4df6"
+      "digest": "sha256:4f424aa472a53edd3904f241d80f108c1050e63e2042f85e271e03f97be6e682"
     }
   ]
 }
