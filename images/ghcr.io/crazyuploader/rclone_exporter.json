@@ -1,8 +1,8 @@
 {
   "releases": [
     {
-      "version": "latest",
-      "releaseTimestamp": "2026-11-11T23:37:34Z",
+      "version": "v1.8",
+      "releaseTimestamp": "2026-12-16T04:20:38Z",
       "digest": "sha256:4a2aeaaf86addff1f19cf188a0c9b5e0d63382786268088f1304b3797a0de1d6"
     }
   ]
