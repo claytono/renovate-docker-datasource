@@ -24,6 +24,16 @@
       "version": "v3.8.2",
       "releaseTimestamp": "2026-12-10T23:12:21Z",
       "digest": "sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968"
+    },
+    {
+      "version": "3.8.3",
+      "releaseTimestamp": "2026-12-17T23:10:53Z",
+      "digest": "sha256:06107e29a84b949f5c194b49407c5d09370ebc7e43d4fb1ae2b4652231cf7fb7"
+    },
+    {
+      "version": "v3.8.3",
+      "releaseTimestamp": "2026-12-17T23:12:41Z",
+      "digest": "sha256:06107e29a84b949f5c194b49407c5d09370ebc7e43d4fb1ae2b4652231cf7fb7"
     }
   ]
 }
