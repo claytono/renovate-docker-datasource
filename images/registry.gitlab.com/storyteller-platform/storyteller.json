@@ -14,6 +14,11 @@
       "version": "web-v2.14.27",
       "releaseTimestamp": "2026-12-18T04:20:38Z",
       "digest": "sha256:470311d6f2a1a447f6563e6f8b9711f4586ecc487184c513ac48cead8c6c1f50"
+    },
+    {
+      "version": "web-v2.14.28",
+      "releaseTimestamp": "2026-12-19T04:20:01Z",
+      "digest": "sha256:664bede324528b619bfe2439084ec7965ee317468f845dfdd5ee020a583eab0f"
     }
   ]
 }
