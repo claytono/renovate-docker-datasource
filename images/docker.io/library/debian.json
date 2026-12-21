@@ -3,12 +3,12 @@
     {
       "version": "13-slim",
       "releaseTimestamp": "2026-11-05T08:24:16Z",
-      "digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747"
+      "digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979"
     },
     {
       "version": "stable-slim",
       "releaseTimestamp": "2026-11-05T08:27:13Z",
-      "digest": "sha256:cca278b81870b7181a348383880667206bd348c46de2d4aca3db9eb0ca94f873"
+      "digest": "sha256:09afc6087a444deec19abd798c3329eb75ced50e45e37455e4fe638ef4bc84db"
     }
   ]
 }
