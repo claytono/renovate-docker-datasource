@@ -14,6 +14,11 @@
       "version": "v4.0.0-cuda",
       "releaseTimestamp": "2026-12-19T04:20:01Z",
       "digest": "sha256:32c589803e46cfbc8bab0994e4974a6d3266e79abf65c4ae7394d5efd58128d8"
+    },
+    {
+      "version": "v4.0.1-cuda",
+      "releaseTimestamp": "2026-12-22T04:20:41Z",
+      "digest": "sha256:2706febbca9f005b4eddb8c0e4dac827f627e510a6c68d8212acb24775cfd92f"
     }
   ]
 }
