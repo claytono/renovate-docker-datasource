@@ -659,6 +659,56 @@
       "version": "45.49.5",
       "releaseTimestamp": "2026-12-23T04:21:32Z",
       "digest": "sha256:cd9a8a3b2861a6688f5928a51aa738db8c176af8b16143d30d5c4b35b4b79c20"
+    },
+    {
+      "version": "45.49.10",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:74575559cd052a6cf244ec2fe5e09720ed3934b86e289fbf18880feeddc6efe2"
+    },
+    {
+      "version": "45.49.11",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:13022af43e7bc546322a42fad984d9d4ed6c4927db91fa7fb82df2309e1fd5fd"
+    },
+    {
+      "version": "45.49.12",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:50008f498629130c40b7b8a11b59c377fdf84e0688134d75a7fc3fec507e1441"
+    },
+    {
+      "version": "45.49.13",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:12d1ab8d802d50c5232c592a40ae1df628d00ae6ada74b56c0fa53a9e383de73"
+    },
+    {
+      "version": "45.49.6",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:912af70bc66d1204339576df0100dede11b13dad290f748544c4f2afd23697b6"
+    },
+    {
+      "version": "45.49.7",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:76dd7c85d75ea7c190d26fc3f3c96b9215c81f4834e563460567013f06376ae8"
+    },
+    {
+      "version": "45.49.8",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:f32dc5127345f9d0c30a50a3cb111f1925e5720fe9acd42b0c417f3cadecb4ca"
+    },
+    {
+      "version": "45.49.9",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:34ebc93c3327b7828fcf63664a5ca040c03cb32d97d49c6093716f862915735f"
+    },
+    {
+      "version": "45.50.0",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:6ffb72c152b7545dc6f50d80ee2fcdf0198fe41da487114097ffffe5e4bb8c07"
+    },
+    {
+      "version": "45.50.1",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:80fc800d7b00b3e21a9af555d13e355576ff64ad6987e54eb195a65d4815e9a0"
     }
   ]
 }

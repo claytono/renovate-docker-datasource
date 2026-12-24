@@ -34,6 +34,21 @@
       "version": "1.4.1b1-arm64",
       "releaseTimestamp": "2026-12-12T04:25:03Z",
       "digest": "sha256:ecf4ff6bc0e8df91fce5d0890e7d203a0b7c3f9efb981d35cc82012735873d8a"
+    },
+    {
+      "version": "1.4.1",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:0dae08ffdff5b22d5e602879d6e332dc0cec87d99991ed60a5060ce27aeb8a9a"
+    },
+    {
+      "version": "1.4.1-amd64",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:0329f9f1f4e94429b6347b31326fa77b378ef3c9fd1ff19d170112a7fbf355e8"
+    },
+    {
+      "version": "1.4.1-arm64",
+      "releaseTimestamp": "2026-12-24T04:21:31Z",
+      "digest": "sha256:79f9cfe93d415667831db623df78a6f7fc38d40c1658efee10137b54c024584d"
     }
   ]
 }
