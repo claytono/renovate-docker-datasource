@@ -19,6 +19,11 @@
       "version": "0.5.3",
       "releaseTimestamp": "2026-12-23T21:45:56Z",
       "digest": "sha256:9f3cbaad93d03f09674c8a614f92e0121db4052b0e0d6347e40a76e9f73cb0d9"
+    },
+    {
+      "version": "0.6.0",
+      "releaseTimestamp": "2026-12-25T06:08:17Z",
+      "digest": "sha256:d3f3aa71edf2e68fbd3fa1054fd5697899fe058522c65c9cab43412cb6661e46"
     }
   ]
 }
