@@ -1,9 +1,0 @@
-{
-  "releases": [
-    {
-      "version": "v1.11.5",
-      "releaseTimestamp": "2026-10-21T14:32:02Z",
-      "digest": "sha256:bf6442633f6129d3e3f9861fa14c77bc012d74b33a1dd213d7b458b89ce3cc5d"
-    }
-  ]
-}
