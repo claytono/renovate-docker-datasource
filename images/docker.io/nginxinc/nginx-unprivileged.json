@@ -1,9 +1,0 @@
-{
-  "releases": [
-    {
-      "version": "1.31-alpine",
-      "releaseTimestamp": "2026-10-19T04:45:42Z",
-      "digest": "sha256:b5047b9b76845eac124358373c6852377c52e4b05834a47647e955dd91cb8f1e"
-    }
-  ]
-}
