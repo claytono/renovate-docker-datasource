@@ -1,0 +1,9 @@
+{
+  "releases": [
+    {
+      "version": "latest",
+      "releaseTimestamp": "2026-07-13T13:30:35Z",
+      "digest": "sha256:9dfd6e18f474c2437081a0397310a264aa368b8364aea772c3b5b22bdd788cf5"
+    }
+  ]
+}
