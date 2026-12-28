@@ -1,0 +1,19 @@
+{
+  "releases": [
+    {
+      "version": "13.0",
+      "releaseTimestamp": "2026-11-12T05:36:57Z",
+      "digest": "sha256:54f493ea0d60b621a5bff84e5b20100f8b86b6efa6b79158e04756c5194a5e4d"
+    },
+    {
+      "version": "13.1",
+      "releaseTimestamp": "2026-12-02T08:37:31Z",
+      "digest": "sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c"
+    },
+    {
+      "version": "12.3",
+      "releaseTimestamp": "2026-12-16T08:36:40Z",
+      "digest": "sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021"
+    }
+  ]
+}
