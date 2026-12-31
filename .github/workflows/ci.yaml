@@ -21,7 +21,7 @@ jobs:
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
 
       - name: Cache pre-commit
-        uses: claytono/github-actions/pre-commit-cache@1f69e44ee07ec106f08be769732bfba25159d177 # main
+        uses: claytono/github-actions/pre-commit-cache@44c2f7916e05e7843aa8565029eaa5d582d15989 # main
 
       - name: Lint
         run: nix develop --command pre-commit run --all-files --show-diff-on-failure
