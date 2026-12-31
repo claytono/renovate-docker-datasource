@@ -574,6 +574,26 @@
       "version": "45.60.0",
       "releaseTimestamp": "2026-12-30T04:21:49Z",
       "digest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767"
+    },
+    {
+      "version": "45.60.1",
+      "releaseTimestamp": "2026-12-31T04:22:08Z",
+      "digest": "sha256:073f2fb1e1bc1b2121b4cb5e8aba8e7f33d4a37ef1b1801de7899dcf8e0b8486"
+    },
+    {
+      "version": "45.60.2",
+      "releaseTimestamp": "2026-12-31T04:22:08Z",
+      "digest": "sha256:696c7da27d3238a921d286eb2fa153394c90b94f6be636151b0426cd2b4198f8"
+    },
+    {
+      "version": "45.60.3",
+      "releaseTimestamp": "2026-12-31T04:22:08Z",
+      "digest": "sha256:e25b16f5d55efcc8b6f7e03a23683026e1c2b5a3575bebb98d6e4d412724e344"
+    },
+    {
+      "version": "45.60.4",
+      "releaseTimestamp": "2026-12-31T04:22:08Z",
+      "digest": "sha256:c45957525ce50a290d1b140ca5642d15affdcf9ec3580bead9455ba555076a47"
     }
   ]
 }

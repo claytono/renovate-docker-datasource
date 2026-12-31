@@ -34,6 +34,11 @@
       "version": "0.7.2",
       "releaseTimestamp": "2026-12-28T05:26:06Z",
       "digest": "sha256:96b8f0a5a08a8004ef0b5eb5e52e1131c065291d27af5eace96ac27423ae3fad"
+    },
+    {
+      "version": "0.7.3",
+      "releaseTimestamp": "2026-12-30T21:00:31Z",
+      "digest": "sha256:4e8de48e65ec40762ee70897cbc067e157ba1e1435bc2aef827762cc5e0c2d88"
     }
   ]
 }
